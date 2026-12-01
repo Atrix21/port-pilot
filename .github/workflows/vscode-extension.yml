@@ -91,7 +91,7 @@ jobs:
         shell: bash
         run: extensions/vscode/bin/portpilot* list --json > /dev/null
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: vsix-${{ matrix.target }}
           path: extensions/vscode/portpilot-${{ matrix.target }}.vsix
